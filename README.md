@@ -1,18 +1,23 @@
 ﻿# Uber Clone
 
-A full-stack ride-hailing web application built with **React + Vite** on the frontend and **Node.js, Express, and MongoDB** on the backend.
+A full-stack ride-hailing web application built for riders and captains with authentication, maps integration, fare estimation, and ride booking.
+
+## Screenshot
+
+<img src="screenshots/start.png" alt="Uber Clone Landing Page" width="280" />
 
 ## Features
 
 - **User & Captain Auth**: Register, login, profile, and logout flows using JWT + bcrypt with blacklisted token support.
 - **Maps Integration**: Address suggestions, geocoding, and distance/time lookup via Google Maps API.
 - **Rides & Fare Estimation**: Fare calculation and ride creation endpoints.
-- **Responsive UI**: Animated React + Tailwind CSS interface for riders and captains (`GSAP` + `Remix Icon`).
+- **Responsive UI**: Animated mobile-first interface for riders and captains.
 
-## Tech Stack
+## Languages Used
 
-- **Frontend**: React 19, Vite, Tailwind CSS, React Router, Axios, GSAP
-- **Backend**: Node.js, Express 5, MongoDB (Mongoose), JWT, bcrypt, express-validator
+- JavaScript
+- HTML
+- CSS
 
 ## Quick Start
 
@@ -32,8 +37,6 @@ JWT_SECRET=<your-jwt-secret>
 GOOGLE_MAPS_API=<your-google-maps-api-key>
 ```
 
-Start the server:
-
 ```bash
 node server.js
 ```
@@ -50,8 +53,6 @@ Create `frontend/.env`:
 ```env
 VITE_BASE_URL=http://localhost:4000
 ```
-
-Start the dev server:
 
 ```bash
 npm run dev
