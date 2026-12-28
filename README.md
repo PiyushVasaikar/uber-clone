@@ -2,9 +2,11 @@
 
 A full-stack ride-hailing web application built for riders and captains with authentication, maps integration, fare estimation, and ride booking.
 
-## Screenshot
+## Screenshots
 
-<img src="screenshots/start.png" alt="Uber Clone Landing Page" width="280" />
+| User Home | Captain Home |
+| --- | --- |
+| <img src="screenshots/user-home.png" alt="Uber Clone User Home" width="260" /> | <img src="screenshots/captain-home.png" alt="Uber Clone Captain Home" width="260" /> |
 
 ## Features
 
