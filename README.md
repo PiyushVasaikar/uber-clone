@@ -4,9 +4,17 @@ A full-stack ride-hailing web application built for riders and captains with aut
 
 ## Screenshots
 
-| User Home | Captain Home |
+### User Flow
+
+| Home | Choose a Vehicle | Confirm Ride |
+| --- | --- | --- |
+| <img src="screenshots/user-home.png" alt="User Home" width="220" /> | <img src="screenshots/choose-vehicle.png" alt="Choose a Vehicle" width="220" /> | <img src="screenshots/confirm-ride.png" alt="Confirm Ride" width="220" /> |
+
+### Captain Flow
+
+| Incoming Ride Request | Confirm & Enter OTP |
 | --- | --- |
-| <img src="screenshots/user-home.png" alt="Uber Clone User Home" width="260" /> | <img src="screenshots/captain-home.png" alt="Uber Clone Captain Home" width="260" /> |
+| <img src="screenshots/captain-home.png" alt="Captain Incoming Ride" width="220" /> | <img src="screenshots/captain-confirm.png" alt="Captain Confirm Ride" width="220" /> |
 
 ## Features
 

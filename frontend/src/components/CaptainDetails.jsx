@@ -5,7 +5,7 @@ const CaptainDetails = () => {
     <div>
          <div className='flex items-center justify-between'>
                 <div className='flex items-center justify-start gap-3'>
-                    <img className='h-10 w-10 rounded-full object-cover' src="https://i.pinimg.com/736x/be/a3/49/bea3491915571d34a026753f4a872000.jpg" alt="" />
+                    <img className='h-10 w-10 rounded-full object-cover' src="/images/captain-avatar.jpg" alt="" />
                     <h4 className='text-lg font-medium'>Harsh Patel</h4>
                 </div>
                 <div>

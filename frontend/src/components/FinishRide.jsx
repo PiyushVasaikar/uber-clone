@@ -12,7 +12,7 @@ const FinishRide = (props) => {
               <h3 className='text-2xl font-semibold mb-5'>Finish this Ride</h3>
             <div className='flex items-center justify-between p-4 border-2 bg-yellow-300 rounded-lg mt-4'>
                 <div className='flex items-center gap-3'>
-                    <img className='h-12 w-10 rounded-full object-cover' src="https://e1.pxfuel.com/desktop-wallpaper/928/355/desktop-wallpaper-sm-on-twitter-random-people.jpg" alt="" />
+                    <img className='h-12 w-10 rounded-full object-cover' src="/images/rider-avatar.jpg" alt="" />
                     <h2 className='text-lg font-medium'>Sarthak Sharma</h2>
                 </div>
                 <h5 className='text-lg font-semibold'>2.2 KM</h5>
